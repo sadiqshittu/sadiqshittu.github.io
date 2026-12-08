@@ -10,11 +10,6 @@ redirect_from:
 
 I am a PhD candidate in the [USER Lab](https://userlab.utk.edu/) at the University of Tennessee, advised by [Dr. Scott Ruoti](https://userlab.utk.edu/scott-ruoti). My research tackles a longstanding challenge in usable security by examining how to make cryptographic systems easier to use in everyday life. I study how people manage cryptographic keys across different systems, with the goal of identifying generalizable design principles for future system
 
-<div class="availability-callout">
-  <p>Seeking an internship for <strong>Summer 2027</strong></p>
-  <p>On the job market for full-time roles starting <strong>Summer 2028</strong></p>
-</div>
-
 ### News
 
 - **09/2026:** Passed my Ph.D. proposal
